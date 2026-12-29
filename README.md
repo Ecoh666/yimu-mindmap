@@ -2,11 +2,13 @@
 
 一款适合整理课堂笔记和考前自测的离线 Android 应用。无需注册，导图保存在本机。
 
-**Android 8.0 及以上** · 简体中文 · v3.1.15
+**Android 8.0 及以上** · 简体中文 · v3.1.16 空白版
 
 ## 下载安装
 
-打开本仓库的 **Releases**，在 v3.1.15 的 **Assets** 中下载 **MindMap-v3.1.15.apk**，然后在安卓手机上打开安装。GitHub 自动生成的 Source code 压缩包无法安装。
+**[下载思维导图 v3.1.16 空白版（APK）](https://github.com/Ecoh666/mindmap-android/releases/download/v3.1.16/MindMap-v3.1.16.apk)** · [最新发布](https://github.com/Ecoh666/mindmap-android/releases/latest)
+
+首次安装不含示例，点击「新建导图」即可开始。覆盖升级保留本机已有导图。
 
 ## 用一张导图复习
 
