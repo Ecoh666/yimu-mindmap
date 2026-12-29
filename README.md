@@ -4,7 +4,7 @@
 <h1 align="center">一目 · YiMu</h1>
 <p align="center">简约的离线思维导图，用来整理笔记和背诵自测。</p>
 <p align="center">
-  <a href="https://github.com/Ecoh666/yimu-android/releases/download/v1.0.0/Yimu-v1.0.0.apk"><strong>下载一目 v1.0.0</strong></a>　·　Android 8.0 及以上　·　<a href="https://github.com/Ecoh666/yimu-android/releases/latest">版本说明</a>
+  <a href="https://github.com/Ecoh666/yimu-android/releases"><strong>查看已发布版本与安装包</strong></a>　·　Android 8.0 及以上
 </p>
 
 ## 从一条思路开始
