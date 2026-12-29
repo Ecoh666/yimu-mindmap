@@ -2,7 +2,7 @@
 
 一目是一款简约的离线思维导图应用。打开就能写，无需注册，也不用联网。导图保存在手机里，随时可以接着整理。
 
-**[下载一目 Android 安装包](https://github.com/Ecoh666/mindmap-android/releases/download/v3.1.17/Yimu-v3.1.17.apk)**　·　[查看最新版本](https://github.com/Ecoh666/mindmap-android/releases/latest)　·　适用于 Android 8.0 及以上
+**[查看最新版本与 Android 安装包](https://github.com/Ecoh666/mindmap-android/releases/latest)**　·　适用于 Android 8.0 及以上
 
 ## 从一条思路开始
 
