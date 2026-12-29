@@ -4,7 +4,7 @@
 <h1 align="center">一目 · YiMu</h1>
 <p align="center">简约的离线思维导图，用来整理笔记和背诵自测。</p>
 <p align="center">
-  <a href="https://github.com/Ecoh666/yimu-android/releases"><strong>查看已发布版本与安装包</strong></a>　·　Android 8.0 及以上
+  <a href="https://github.com/Ecoh666/yimu-mindmap/releases"><strong>查看已发布版本与安装包</strong></a>　·　<a href="https://github.com/Ecoh666/yimu-mindmap/issues/new"><strong>问题反馈</strong></a>　·　Android 8.0 及以上
 </p>
 
 ## 从一条思路开始
@@ -24,3 +24,11 @@
 ## 本机存储
 
 一目无需注册，也没有申请联网权限。导图只保存在当前设备。更新时请直接覆盖安装，卸载应用或清除数据会删除本机导图。PNG 和 PDF 可供查看，无法恢复为可编辑的导图。
+
+## 问题反馈
+
+遇到问题或有功能建议，可以先[查看已有反馈](https://github.com/Ecoh666/yimu-mindmap/issues)，也可以[新建 Issue](https://github.com/Ecoh666/yimu-mindmap/issues/new)。
+
+反馈故障时，请写明手机型号、Android 版本、一目版本、操作步骤、预期结果和实际情况。
+
+**反馈内容公开可见。** 请先遮住截图中的个人信息和私人笔记，无需留下邮箱或手机号。
